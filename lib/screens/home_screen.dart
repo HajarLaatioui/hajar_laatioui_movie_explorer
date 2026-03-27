@@ -88,7 +88,7 @@ final MovieService movieService = MovieService();
                         onChanged: searchMovies,
                         decoration: const InputDecoration(
                           labelText: 'Search movie',
-                          hintText: 'Type a movie title',
+                          hintText: 'type a movie title',
                           border: OutlineInputBorder(),
                           prefixIcon: Icon(Icons.search),
                         ),
